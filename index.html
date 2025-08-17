@@ -1,19 +1,879 @@
-<!doctype html>
-<html>
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<title>My static Space</title>
-		<link rel="stylesheet" href="style.css" />
-	</head>
-	<body>
-		<div class="card">
-			<h1>Welcome to your static Space!</h1>
-			<p>You can modify this app directly by editing <i>index.html</i> in the Files and versions tab.</p>
-			<p>
-				Also don't forget to check the
-				<a href="https://huggingface.co/docs/hub/spaces" target="_blank">Spaces documentation</a>.
-			</p>
-		</div>
-	</body>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Digital para Dentistas - Encha Sua Agenda de Pacientes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #38b2ac 0%, #319795 50%, #2c7a7b 100%);
+        }
+        .guarantee-badge {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-tooth text-teal-600 text-2xl mr-2"></i>
+                <span class="font-bold text-xl text-teal-800">DentalMark</span>
+            </div>
+            <a href="#cta" class="bg-teal-600 hover:bg-teal-700 text-white font-medium py-2 px-6 rounded-full transition duration-300">
+                Quero minha vaga
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <span class="inline-block bg-teal-800 bg-opacity-80 text-sm font-semibold px-3 py-1 rounded-full mb-4">
+                    TURMA ABERTA - VAGAS LIMITADAS
+                </span>
+                <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-6">
+                    Encha Sua Agenda de Pacientes com Marketing Digital <span class="underline">Sem Complicações</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    Aprenda estratégias comprovadas para atrair 3x mais pacientes para seu consultório, mesmo que você não entenda nada de tecnologia.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4 mb-10">
+                    <a href="#cta" class="bg-white text-teal-700 hover:bg-gray-100 font-bold py-4 px-8 rounded-full text-lg transition duration-300 shadow-lg">
+                        Quero minha vaga agora
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#video" class="bg-transparent border-2 border-white hover:bg-white hover:bg-opacity-10 font-medium py-4 px-8 rounded-full text-lg transition duration-300">
+                        <i class="fas fa-play-circle mr-2"></i> Assistir vídeo
+                    </a>
+                </div>
+                <div class="flex flex-wrap justify-center items-center gap-4 text-sm">
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-teal-300 mr-2"></i>
+                        <span>100% online e prático</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-teal-300 mr-2"></i>
+                        <span>7 dias de garantia</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-teal-300 mr-2"></i>
+                        <span>Suporte exclusivo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-12 text-gray-800">
+                Dentistas que <span class="text-teal-600">transformaram</span> seus consultórios
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white p-6 rounded-xl shadow-md testimonial-card transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dra. Ana" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold">Dra. Ana Carolina</h4>
+                            <p class="text-sm text-teal-600">Odontopediatra - SP</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Em 3 meses consegui triplicar meus agendamentos usando apenas o Instagram. O investimento no curso se pagou 12x!"
+                    </p>
+                    <div class="mt-4 flex">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md testimonial-card transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Dr. Roberto" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold">Dr. Roberto Almeida</h4>
+                            <p class="text-sm text-teal-600">Ortodontista - RJ</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Finalmente entendi como fazer meus anúncios renderem. Agora gasto menos e trago mais pacientes qualificados."
+                    </p>
+                    <div class="mt-4 flex">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md testimonial-card transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Dra. Fernanda" class="w-12 h-12 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold">Dra. Fernanda Gomes</h4>
+                            <p class="text-sm text-teal-600">Clínica Geral - MG</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Minha clínica estava quase falindo. Com as estratégias do curso, em 6 meses dobramos o faturamento!"
+                    </p>
+                    <div class="mt-4 flex">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-teal-50 border-l-4 border-teal-600 p-6 rounded-r-lg">
+                <div class="flex">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-quote-left text-teal-600 text-3xl opacity-50"></i>
+                    </div>
+                    <div class="ml-4">
+                        <p class="text-lg italic text-gray-700">
+                            "O Marketing Digital mudou completamente minha relação com os pacientes. Hoje eles chegam no consultório já conhecendo meu trabalho e confiando na minha expertise, o que facilita muito todo o processo."
+                        </p>
+                        <p class="mt-4 font-medium text-teal-800">
+                            Dr. Marcelo Silva - Implantodontista e aluno desde 2021
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opportunity -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800">
+                    O mundo mudou. <span class="text-teal-600">Seus pacientes também.</span>
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Hoje, 9 em cada 10 pacientes pesquisam online antes de escolher um dentista. Se você não aparece quando eles buscam, você está perdendo oportunidades todos os dias.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <div class="bg-red-50 border-l-4 border-red-500 p-4 mb-6 rounded-r-lg">
+                        <h3 class="font-bold text-red-700 mb-2">O PROBLEMA:</h3>
+                        <p class="text-gray-700">
+                            A maioria dos dentistas investe em placas, panfletos e indicações, mas esses métodos tradicionais já não trazem os mesmos resultados de antes.
+                        </p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-teal-100 rounded-full p-1 mt-1">
+                                <i class="fas fa-times text-teal-600 text-xs"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">
+                                <span class="font-semibold">Placas e outdoors</span> - Caros e pouco mensuráveis
+                            </p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-teal-100 rounded-full p-1 mt-1">
+                                <i class="fas fa-times text-teal-600 text-xs"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">
+                                <span class="font-semibold">Panfletos</span> - Baixa conversão e desperdício
+                            </p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-teal-100 rounded-full p-1 mt-1">
+                                <i class="fas fa-times text-teal-600 text-xs"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">
+                                <span class="font-semibold">Indicações</span> - Limitadas e imprevisíveis
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <div class="bg-teal-50 border-l-4 border-teal-500 p-4 mb-6 rounded-r-lg">
+                        <h3 class="font-bold text-teal-700 mb-2">A SOLUÇÃO:</h3>
+                        <p class="text-gray-700">
+                            Marketing Digital permite que pacientes te encontrem quando estão precisando, com custos controlados e resultados mensuráveis.
+                        </p>
+                    </div>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-teal-100 rounded-full p-1 mt-1">
+                                <i class="fas fa-check text-teal-600 text-xs"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">
+                                <span class="font-semibold">Google Ads</span> - Apareça quando pacientes buscam por tratamentos
+                            </p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-teal-100 rounded-full p-1 mt-1">
+                                <i class="fas fa-check text-teal-600 text-xs"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">
+                                <span class="font-semibold">Instagram Profissional</span> - Construa autoridade e confiança
+                            </p>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 bg-teal-100 rounded-full p-1 mt-1">
+                                <i class="fas fa-check text-teal-600 text-xs"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">
+                                <span class="font-semibold">Gestão de Reputação</span> - Tenha mais avaliações 5 estrelas
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#cta" class="inline-block bg-teal-600 hover:bg-teal-700 text-white font-bold py-4 px-8 rounded-full text-lg transition duration-300 shadow-lg">
+                    Quero aprender essas estratégias
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You'll Learn -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800">
+                    O que você vai <span class="text-teal-600">dominar</span> no curso
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Um método passo a passo para atrair pacientes qualificados sem depender de indicações ou sorte
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-teal-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-search-dollar text-teal-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg">Google Ads para Dentistas</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        Como aparecer no topo do Google quando pacientes buscam por tratamentos odontológicos na sua região, com o menor custo por clique.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-teal-100 p-3 rounded-full mr-4">
+                            <i class="fab fa-instagram text-teal-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg">Instagram que Converte</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        Estratégias comprovadas para transformar seu Instagram em uma máquina de captação de pacientes, mesmo que você não goste de aparecer.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-teal-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-star text-teal-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg">Gestão de Reputação</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        O sistema para conseguir mais avaliações 5 estrelas no Google e transformar pacientes satisfeitos em promotores da sua clínica.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-teal-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-comments text-teal-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg">Atendimento que Encanta</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        Scripts prontos para sua recepcionista converter mais ligações em consultas agendadas e diminuir as desistências.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-teal-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-funnel-dollar text-teal-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg">Funil de Vendas Digital</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        Como criar um sistema automático que nutre leads e transforma pacientes em potencial em consultas agendadas sem esforço.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-teal-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-chart-line text-teal-600 text-xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg">Análise de Resultados</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        Métricas que realmente importam e como ajustar suas campanhas para obter o melhor retorno sobre seu investimento em marketing.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="max-w-3xl mx-auto bg-teal-600 text-white p-6 rounded-xl shadow-lg">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/3 mb-4 md:mb-0 flex justify-center">
+                        <i class="fas fa-gift text-5xl opacity-80"></i>
+                    </div>
+                    <div class="md:w-2/3 md:pl-6 text-center md:text-left">
+                        <h3 class="font-bold text-xl mb-2">BÔNUS EXCLUSIVO</h3>
+                        <p class="mb-4">
+                            Acesso vitalício às atualizações do curso e ao grupo privado de dentistas onde compartilhamos cases e estratégias em primeira mão.
+                        </p>
+                        <p class="font-semibold">
+                            Valor: R$997/mês (seu acesso é vitalício sem custo adicional)
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Structure -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800">
+                    Como funciona o <span class="text-teal-600">DentalMark</span>
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Um método simples e prático para você implementar mesmo com a rotina corrida do consultório
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="text-center">
+                    <div class="bg-teal-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-laptop text-teal-600 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Aulas Online</h3>
+                    <p class="text-gray-600">
+                        Vídeo-aulas objetivas e direto ao ponto que você assiste no seu ritmo, de qualquer dispositivo.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-teal-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-chalkboard-teacher text-teal-600 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Mentorias Ao Vivo</h3>
+                    <p class="text-gray-600">
+                        Encontros semanais para tirar dúvidas e ver casos reais de outros dentistas.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-teal-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-tools text-teal-600 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Materiais Práticos</h3>
+                    <p class="text-gray-600">
+                        Planilhas, templates e checklists prontos para você implementar imediatamente.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="max-w-3xl mx-auto bg-gray-50 p-6 rounded-xl border border-gray-200">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/4 mb-4 md:mb-0 flex justify-center">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Instrutor" class="w-20 h-20 rounded-full object-cover border-4 border-teal-500">
+                    </div>
+                    <div class="md:w-3/4 md:pl-6 text-center md:text-left">
+                        <h3 class="font-bold text-lg mb-2">Suporte Exclusivo</h3>
+                        <p class="text-gray-600">
+                            Acesso direto ao instrutor e equipe para tirar dúvidas durante sua implementação. Não fique travado em nenhuma etapa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment -->
+    <section class="py-16 bg-teal-700 text-white" id="cta">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6">
+                    Investimento que <span class="underline">se paga com 1 único paciente</span>
+                </h2>
+                <p class="text-lg opacity-90">
+                    Compare com o que você gastaria contratando uma agência de marketing ou deixando sua agenda vazia...
+                </p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto bg-white text-gray-800 rounded-xl shadow-2xl overflow-hidden">
+                <div class="p-8">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h3 class="font-bold text-2xl text-teal-800">DentalMark PRO</h3>
+                            <p class="text-gray-600">Acesso completo ao curso</p>
+                        </div>
+                        <div class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-bold">
+                            OFERTA POR TEMPO LIMITADO
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <div class="flex items-end">
+                            <span class="text-5xl font-bold text-teal-800">R$ 1.997</span>
+                            <span class="ml-2 text-gray-500 line-through">R$ 3.497</span>
+                            <span class="ml-2 bg-teal-100 text-teal-800 px-2 py-1 rounded-full text-sm font-bold">43% OFF</span>
+                        </div>
+                        <p class="text-gray-600 mt-2">ou 12x de R$ 197,80 no cartão</p>
+                    </div>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-teal-500 mr-3"></i>
+                            <span>Acesso vitalício a todas as aulas</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-teal-500 mr-3"></i>
+                            <span>Mentorias ao vivo semanais por 6 meses</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-teal-500 mr-3"></i>
+                            <span>Grupo exclusivo de alunos</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-teal-500 mr-3"></i>
+                            <span>Materiais práticos para download</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-teal-500 mr-3"></i>
+                            <span>Suporte prioritário por WhatsApp</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#" class="block w-full bg-teal-600 hover:bg-teal-800 text-white font-bold py-4 px-6 rounded-lg text-center transition duration-300 mb-6">
+                        QUERO ME INSCREVER AGORA
+                    </a>
+                    
+                    <div class="flex items-center justify-center">
+                        <img src="https://via.placeholder.com/40x25" alt="Cartões" class="h-6 mr-2">
+                        <img src="https://via.placeholder.com/40x25" alt="Cartões" class="h-6 mr-2">
+                        <img src="https://via.placeholder.com/40x25" alt="Cartões" class="h-6 mr-2">
+                        <img src="https://via.placeholder.com/40x25" alt="Cartões" class="h-6">
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 px-8 py-6 border-t border-gray-200">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <div class="guarantee-badge bg-white p-2 rounded-full shadow-md">
+                                <i class="fas fa-shield-alt text-teal-600 text-2xl"></i>
+                            </div>
+                        </div>
+                        <div class="ml-4">
+                            <p class="font-bold text-gray-800">Garantia de 7 dias</p>
+                            <p class="text-sm text-gray-600">
+                                Se em 7 dias você achar que o curso não é para você, devolvemos 100% do seu investimento sem burocracia.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency -->
+    <section class="py-16 bg-red-600 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6">
+                    <i class="fas fa-exclamation-triangle mr-2"></i> ÚLTIMAS VAGAS PARA TURMA DE JULHO
+                </h2>
+                <p class="text-xl mb-8">
+                    As inscrições encerram em <span class="font-bold underline">3 dias</span> ou quando todas as vagas forem preenchidas
+                </p>
+                
+                <div class="bg-white bg-opacity-20 rounded-lg p-6 inline-block mb-8">
+                    <div class="text-4xl font-bold mb-2" id="countdown">72:00:00</div>
+                    <div class="flex justify-between text-sm">
+                        <span>Horas</span>
+                        <span>Minutos</span>
+                        <span>Segundos</span>
+                    </div>
+                </div>
+                
+                <p class="text-lg mb-8">
+                    A próxima turma só abre em 3 meses. Não perca essa oportunidade de transformar seu consultório agora.
+                </p>
+                
+                <a href="#cta" class="inline-block bg-white text-red-600 hover:bg-gray-100 font-bold py-4 px-8 rounded-full text-lg transition duration-300 shadow-lg">
+                    GARANTIR MINHA VAGA
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- More Testimonials -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800">
+                    Resultados <span class="text-teal-600">reais</span> de dentistas como você
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Veja o que nossos alunos estão conquistando após implementar as estratégias
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Dra. Juliana" class="w-16 h-16 rounded-full object-cover mr-4 border-2 border-teal-500">
+                        <div>
+                            <h4 class="font-bold">Dra. Juliana Mendes</h4>
+                            <p class="text-sm text-teal-600">Clínica Geral - BA</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        "Consegui encher minha agenda em 2 meses usando apenas o Instagram. Antes tinha 3-4 pacientes por dia, hoje atendo 8-10 diariamente."
+                    </p>
+                    <div class="bg-gray-100 p-4 rounded-lg">
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium">Antes</span>
+                            <span class="font-medium">Depois</span>
+                        </div>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-red-500 font-bold">3-4/dia</span>
+                            <i class="fas fa-arrow-right text-gray-400"></i>
+                            <span class="text-teal-600 font-bold">8-10/dia</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Dr. Carlos" class="w-16 h-16 rounded-full object-cover mr-4 border-2 border-teal-500">
+                        <div>
+                            <h4 class="font-bold">Dr. Carlos Eduardo</h4>
+                            <p class="text-sm text-teal-600">Ortodontista - PR</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        "Meu ROI com Google Ads melhorou 5x depois do curso. Antes gastava R$800 para trazer 1 paciente, hoje gasto R$160 com a mesma qualidade."
+                    </p>
+                    <div class="bg-gray-100 p-4 rounded-lg">
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium">Antes</span>
+                            <span class="font-medium">Depois</span>
+                        </div>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-red-500 font-bold">R$800/pac</span>
+                            <i class="fas fa-arrow-right text-gray-400"></i>
+                            <span class="text-teal-600 font-bold">R$160/pac</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-teal-600 text-white p-6 rounded-xl shadow-lg">
+                    <div class="flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/4 mb-4 md:mb-0 flex justify-center">
+                            <i class="fas fa-play-circle text-5xl opacity-80"></i>
+                        </div>
+                        <div class="md:w-3/4 md:pl-6 text-center md:text-left">
+                            <h3 class="font-bold text-xl mb-2">ASSISTA AO DEPOIMENTO</h3>
+                            <p class="mb-4">
+                                Dra. Patrícia conta como saiu de uma agenda vazia para ter que recusar pacientes após implementar as estratégias do DentalMark.
+                            </p>
+                            <a href="#video" class="inline-flex items-center text-white font-medium underline">
+                                <i class="fas fa-play mr-2"></i> Assistir vídeo completo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                        <div class="relative">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Instrutor" class="w-64 h-64 rounded-full object-cover border-4 border-teal-500 shadow-lg">
+                            <div class="absolute -bottom-3 -right-3 bg-teal-600 text-white rounded-full p-3 shadow-lg">
+                                <i class="fas fa-medal text-xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 md:pl-12">
+                        <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800">
+                            Quem vai te <span class="text-teal-600">ensinar</span>
+                        </h2>
+                        <p class="text-lg font-medium mb-4">
+                            Ricardo Martins - Especialista em Marketing para Dentistas
+                        </p>
+                        <p class="text-gray-600 mb-4">
+                            Com mais de 8 anos de experiência no mercado digital, já ajudou mais de 1.200 dentistas em todo Brasil a aumentarem seus resultados através do marketing digital.
+                        </p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-teal-600 mt-1 mr-2"></i>
+                                <span>Formado em Marketing com Pós em Digital</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-teal-600 mt-1 mr-2"></i>
+                                <span>Ex-consultor de grandes redes odontológicas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-teal-600 mt-1 mr-2"></i>
+                                <span>Palestrante em principais eventos de odontologia</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-teal-600 mt-1 mr-2"></i>
+                                <span>Criador do método DentalMark aplicado em 17 estados</span>
+                            </li>
+                        </ul>
+                        <div class="flex items-center">
+                            <i class="fas fa-quote-left text-teal-600 text-2xl opacity-50 mr-4"></i>
+                            <p class="text-gray-700 italic">
+                                "Meu propósito é ajudar dentistas a conquistarem independência financeira através do marketing digital, sem precisar depender de terceiros ou sorte."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800">
+                    Perguntas <span class="text-teal-600">frequentes</span>
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Tire suas dúvidas sobre o DentalMark
+                </p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <button class="faq-toggle w-full flex justify-between items-center text-left">
+                        <h3 class="font-bold text-lg">Preciso ter conhecimento prévio de marketing?</h3>
+                        <i class="fas fa-chevron-down text-teal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">
+                            Não! O curso foi desenvolvido para dentistas sem qualquer conhecimento em marketing. Começamos do zero e te guiamos passo a passo em cada estratégia.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <button class="faq-toggle w-full flex justify-between items-center text-left">
+                        <h3 class="font-bold text-lg">Funciona para clínicas pequenas ou recém-abertas?</h3>
+                        <i class="fas fa-chevron-down text-teal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">
+                            Sim! Na verdade, muitas das estratégias são ainda mais eficientes para clínicas pequenas, pois permitem que você compita de igual para igual com grandes redes, usando a personalização a seu favor.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <button class="faq-toggle w-full flex justify-between items-center text-left">
+                        <h3 class="font-bold text-lg">Quanto tempo preciso dedicar por semana?</h3>
+                        <i class="fas fa-chevron-down text-teal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">
+                            Recomendamos de 2-3 horas por semana para assistir às aulas e implementar as estratégias. Todo o conteúdo foi pensado para dentistas com rotinas corridas.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <button class="faq-toggle w-full flex justify-between items-center text-left">
+                        <h3 class="font-bold text-lg">Quanto tempo tenho acesso ao curso?</h3>
+                        <i class="fas fa-chevron-down text-teal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">
+                            O acesso é vitalício! Você pode assistir quando e quantas vezes quiser, além de receber todas as atualizações futuras sem custo adicional.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <button class="faq-toggle w-full flex justify-between items-center text-left">
+                        <h3 class="font-bold text-lg">E se eu não conseguir resultados?</h3>
+                        <i class="fas fa-chevron-down text-teal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content mt-4 hidden">
+                        <p class="text-gray-600">
+                            Oferecemos uma garantia incondicional de 7 dias. Se você aplicar as estratégias e não ver valor no curso, devolvemos 100% do seu investimento. Sem perguntas, sem burocracia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-16 bg-teal-800 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6">
+                    Transforme seu consultório hoje mesmo
+                </h2>
+                <p class="text-xl mb-8">
+                    Pare de perder pacientes para a concorrência e comece a encher sua agenda com quem realmente precisa dos seus serviços.
+                </p>
+                
+                <div class="bg-white text-gray-800 rounded-lg p-6 inline-block mb-8">
+                    <div class="text-3xl font-bold text-teal-800 mb-2">R$ 1.997</div>
+                    <div class="text-sm text-gray-600">ou 12x de R$ 197,80</div>
+                </div>
+                
+                <div class="mb-8">
+                    <a href="#cta" class="inline-block bg-teal-600 hover:bg-teal-700 text-white font-bold py-4 px-8 rounded-full text-lg transition duration-300 shadow-lg">
+                        QUERO MINHA VAGA AGORA
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 text-sm">
+                    <div class="flex items-center">
+                        <i class="fas fa-lock text-teal-300 mr-2"></i>
+                        <span>Pagamento 100% seguro</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-shield-alt text-teal-300 mr-2"></i>
+                        <span>Garantia de 7 dias</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-headset text-teal-300 mr-2"></i>
+                        <span>Suporte prioritário</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="flex justify-center mb-6">
+                    <i class="fas fa-tooth text-teal-500 text-2xl"></i>
+                </div>
+                <p class="mb-4">
+                    DentalMark - Marketing Digital para Dentistas © 2023
+                </p>
+                <p class="text-sm mb-6">
+                    CNPJ: 12.345.678/0001-99 | Todos os direitos reservados
+                </p>
+                <div class="flex justify-center space-x-4 mb-6">
+                    <a href="#" class="text-gray-400 hover:text-teal-500 transition duration-300">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-teal-500 transition duration-300">
+                        <i class="fab fa-facebook text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-teal-500 transition duration-300">
+                        <i class="fab fa-youtube text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-teal-500 transition duration-300">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                    </a>
+                </div>
+                <p class="text-xs">
+                    Este site não é afiliado ao Facebook ou a qualquer entidade do Facebook. Depois que você sair do Facebook, a responsabilidade não é deles e sim do nosso site. Fazemos todos os esforços para indicar claramente e mostrar todas as provas do produto e usamos resultados reais. Nós não vendemos o seu e-mail ou qualquer informação para terceiros. Jamais fazemos nenhum tipo de spam. Se você tiver alguma dúvida, sinta-se à vontade para entrar em contato conosco através do e-mail suporte@dentalmark.com.br. <br><br>
+                    Os resultados referentes ao serviço foram avaliados e comprovados por nossos clientes. Não garantimos os resultados iguais para todos, estes variam de pessoa para pessoa dependendo de diversos fatores individuais. As informações fornecidas neste site destina-se ao seu conhecimento geral e não substitui um aconselhamento profissional.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const now = new Date();
+            const endDate = new Date();
+            endDate.setDate(now.getDate() + 3); // 3 days from now
+            endDate.setHours(23, 59, 59, 999);
+            
+            const diff = endDate - now;
+            
+            const hours = Math.floor(diff / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('countdown').textContent = 
+                `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        
+        // FAQ Toggle
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+<p style="border-radius: 8px; text-align: center; font-size: 12px; color: #fff; margin-top: 16px;position: fixed; left: 8px; bottom: 8px; z-index: 10; background: rgba(0, 0, 0, 0.8); padding: 4px 8px;">Made with <img src="https://enzostvs-deepsite.hf.space/logo.svg" alt="DeepSite Logo" style="width: 16px; height: 16px; vertical-align: middle;display:inline-block;margin-right:3px;filter:brightness(0) invert(1);"><a href="https://enzostvs-deepsite.hf.space" style="color: #fff;text-decoration: underline;" target="_blank" >DeepSite</a> - 🧬 <a href="https://enzostvs-deepsite.hf.space?remix=OsmarGR2/dentalmark-curso-de-marketing" style="color: #fff;text-decoration: underline;" target="_blank" >Remix</a></p></body>
 </html>
